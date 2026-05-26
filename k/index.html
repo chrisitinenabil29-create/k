@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لأجلك فقط ❤</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="hearts-container" id="heartsContainer"></div>
+
+<div class="card" id="lockCard">
+  <img src="yourphoto.jpg" class="profile" onerror="this.style.display='none'" />
+  <h1>بحبك يا حيوان بس مش هسامحك 🙄💔</h1>
+  <p>لو شاطر اكتب كلمة السر عشان تدخل...</p>
+  <input type="password" id="pass" placeholder="اكتب كلمة السر هنا..." />
+  <button onclick="unlock()">💕 فتح 💕</button>
+</div>
+
+<div class="hidden" id="content">
+  <div class="card content-card">
+    
+    <div class="counter">
+      <p>بقالنا مع بعض ودوشين دماغ بعض بقالنا:</p>
+      <div id="timer">يتم الحساب...</div>
+    </div>
+
+    <div class="slider-container">
+      <div class="slider" id="slider">
+        <img src="photo1.jpeg" class="slide active" onerror="this.src='yourphoto.yourphoto.jpeg'" />
+        <img src="photo2.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo3.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo4.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo5.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo6.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo7.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo8.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo9.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo10.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo11.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+        <img src="photo12.jpeg" class="slide" onerror="this.src='yourphoto.jpeg'" />
+      </div>
+    </div>
+
+    <div class="love-message">
+      <h3>كل ثانية بتعدي وأنت في قلبي ❤️</h3>
+      <p id="editableText">
+        كل ثانية بتعدي وأنتَ دايماً في قلبي وعقلي. السايت ده عملته مخصوص عشانك، عشان يفكرنا بكل يوم وبكل لحظة حلوة عشناها سوا ومكمله معانا. أنتَ مش بس أغلى حاجة في حياتي، أنتَ الأمان والضحكة والكتف اللي بسند عليه. ومهما حصل بينا أو زعلنا، دايماً مكانك جوة قلبي ثابت ومبيتغيرش، يا أجدع وأحن حد في الدنيا كلها. ربنا يخليك ليا وندوم سوا لآخر العمر. 🥰✨
+      </p>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="music.mp4" type="audio/mp4">
+    </audio>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

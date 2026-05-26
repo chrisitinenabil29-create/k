@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3, #ffb3cd);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  color: #4a0e17;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* الكارت الزجاجي الوردي الرقيق */
+.card {
+  width: 340px;
+  padding: 25px;
+  text-align: center;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(255, 117, 140, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  z-index: 10;
+  transition: all 0.5s ease;
+}
+
+.profile {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff4d79;
+  box-shadow: 0 0 15px rgba(255, 77, 121, 0.5);
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 22px;
+  color: #7a1f2d;
+  margin: 10px 0;
+}
+
+input {
+  width: 85%;
+  padding: 12px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 77, 121, 0.3);
+  margin-top: 15px;
+  text-align: center;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #7a1f2d;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(45deg, #ff4d79, #ff758c);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 77, 121, 0.4);
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.content-card {
+  max-height: 85vh;
+  overflow-y: auto;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+/* شريط الصور المتقلب (Slider) */
+.slider-container {
+  width: 100%;
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  margin-top: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+/* العداد والكلام */
+.counter {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 10px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #7a1f2d;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+#timer {
+  font-size: 18px;
+  color: #ff0044;
+  margin-top: 5px;
+}
+
+.love-message {
+  margin-top: 15px;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 15px;
+  border-radius: 15px;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+audio {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* تأثير القلوب المتحركة */
+.hearts-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  color: rgba(255, 77, 121, 0.6);
+  animation: floatUp 5s linear infinite;
+  bottom: -20px;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-105vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
